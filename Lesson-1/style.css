@@ -1,0 +1,10 @@
+body {
+  margin: auto;
+  background: black;
+  color: white;
+}
+button{
+    background: red;
+    color: white;
+    border: none;
+}

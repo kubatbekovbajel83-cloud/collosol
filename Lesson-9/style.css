@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.div {
+  background-color: rgb(151, 195, 107);
+  padding: 10px;
+}
+
+header {
+  background-color: pink;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 30px;
+  color: palevioletred;
+  text-transform: uppercase;
+}
+footer {
+  background-color: pink;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 30px;
+  color: palevioletred;
+  text-transform: uppercase;
+}
+
+.section-one {
+  margin: 10px;
+}
+
+nav {
+  display: inline-block;
+  background-color: aqua;
+  width: 20%;
+  height: 500px;
+  font-size: 50px;
+  text-align: center;
+  color: rgba(18, 51, 51, 0.737);
+  padding: 290px 0 150px 0;
+}
+
+aside {
+  display: inline-block;
+  background-color: rgb(17, 183, 97);
+  width: 23%;
+  height: 500px;
+  font-size: 50px;
+  text-align: center;
+  color: rgba(18, 51, 51, 0.737);
+  padding: 290px 0 150px 0;
+}
+
+.section-child {
+  background-color: antiquewhite;
+  display: inline-block;
+  width: 800px;
+  height: 490px;
+  padding-top: 10px;
+  text-align: center;
+  font-size: 50px;
+  color: fuchsia;
+  margin: 0 10px;
+}
+
+article {
+  background-color: rgb(186, 156, 213);
+  color: blueviolet;
+  margin: 32px;
+  padding: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

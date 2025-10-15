@@ -1,0 +1,105 @@
+/* .green {
+  width: 90%;
+  height: 700px;
+  margin: 10px; 
+  background: green;
+  display: flex;
+}
+  
+.red{
+    margin: 10px;
+    width: 48%;
+    height: 680px;
+    background: red;
+}
+
+.blue{
+    margin: 10px;
+    width: 48%;
+    height: 680px;
+    background: blue;
+} */
+
+/* .div1 {
+  width: 98%;
+  height: 600px;
+  margin: 10px auto;
+  background-color: green;
+  padding: 10px;
+}
+
+.red1 {
+  margin-right: 10px;
+  background: red;
+  padding-right: 720px;
+  padding-bottom: 580px;
+}
+
+.blue1 {
+  background: blue;
+  padding-right: 720px;
+  padding-bottom: 580px;
+}  */
+
+/* body {
+  background: rgb(54, 44, 64);
+}
+
+.login{
+    width: 340px;
+    margin: 90px auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.login h1 {
+    color: white;
+    margin: auto;
+}
+
+.login input {
+    width: 300px;
+    padding: 8px;
+    border-radius: 6px;
+    background: rgb(51, 48, 47);
+    margin: 5px auto;
+    border: 1px solid;
+}
+
+.login button{
+    background: rgb(37, 37, 174);
+    width: 320px;
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    color: white;
+    margin: 8px auto;
+} */
+
+body {
+  background: rgb(191, 171, 121);
+}
+.bael2 {
+  color: brown;
+}
+
+.bael {
+  color: rgb(186, 31, 31);
+}
+
+h2 {
+  color: brown;
+}
+
+ .baiel3{
+  color: brown;
+}
+
+.bat{
+  color: brown;
+}
+
+.dan{
+  color: brown;
+}

@@ -1,0 +1,114 @@
+/* .box {
+  background-color: aqua;
+  padding: 170px;
+  margin-bottom: 50px;
+  }
+
+.childBox {
+  background-color: blue;
+  display: inline-block;
+  width: 550px;
+  height: 500px;
+}
+
+.two {
+  background-color: rgb(red, green, blue);
+  display: inline-block;
+  width: 250px;
+  height: 200px;
+}
+
+.three {
+  background-color: yellow;
+  padding-right: 520px;
+  padding-bottom: 480px;
+}
+
+.ten{
+    width: 200px;
+    height: 200px;
+    border: 2px solid blue;
+
+} */
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.conbox {
+  background-color: rgb(96, 157, 160);
+  height: 1000px;
+  h1 {
+    text-align: center;
+  }
+}
+
+button {
+  display: block;
+  border: 2px dashed;
+  background-color: rgba(122, 210, 201, 0.659);
+  width: 300px;
+  margin: 40px;
+  font-weight: 100px;
+  padding: 30px;
+  border-radius: 7px;
+}
+
+.conbox1 {
+  width: 70px;
+  margin: 500px auto;
+  margin-top: 40px;
+  padding-right: 100px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.trevl {
+  background-color: rgb(43, 42, 42);
+}
+
+button {
+  background-color: darkgrey;
+  width: 150px;
+  padding: 15px;
+  border-radius: 7px;
+  color: orangered;
+}
+
+/*  */
+
+.box {
+  border: 5px solid gray;
+  padding: 10px;
+}
+
+.boxChild {
+  border: 5px solid rgb(114, 46, 46);
+  padding: 50px;
+}
+
+.redbocx {
+  border: 5px solid red;
+  padding: 30px;
+  padding: 30px;
+  box-shadow: 2px 1px 2px 1px;
+}
+
+.greenbox {
+  border: 5px solid green;
+  margin-top: 10px;
+  padding: 30px;
+  box-shadow: 2px 1px 2px 1px;
+}
+
+
+
+
+
+
+
+

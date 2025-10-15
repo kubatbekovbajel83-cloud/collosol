@@ -1,0 +1,36 @@
+/* body {
+  background-color: rgb(36, 35, 35);
+}
+.centr {
+  background-color: rgb(168, 170, 171);
+}
+
+button {
+  background-color: rgb(74, 73, 73);
+  color: black;
+  width: 100px;
+  height: 40px;
+} */
+
+body {
+  background-color: bisque;
+  margin: 0;
+  height: 0;
+}
+
+/* .sulll {
+  background-color: rgb(227, 225, 223);
+} */
+.sulll{
+  background: rgb(218, 214, 208);
+  font-size: 20px;
+}
+.baiel1{
+  font-weight: 700px;
+  color: rgb(20, 18, 18);
+  margin-right: 6px;
+  color: black;
+  font-size: 25px;
+}
+
+

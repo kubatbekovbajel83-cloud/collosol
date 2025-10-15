@@ -1,0 +1,130 @@
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial,
+    sans-serif;
+  background: #fff;
+  color: #333;
+}
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 28px;
+  border-bottom: 1px solid #ddd;
+  background: #fff;
+}
+
+.margin {
+  font-weight: bold;
+  font-size: 20px;
+  background: #111;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.said {
+  list-style: none;
+  display: flex;
+  gap: 24px; */
+/* } */
+
+/* .said {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+}
+
+.right {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.right a {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+}
+
+.btn {
+  background: #0066ff;
+  color: #fff !important;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+.p1 {
+  color: rgb(0, 136, 255);
+}
+
+.set {
+  width: 750px;
+  height: 40px;
+} */
+
+/* .foton {
+  background: #a0a0a0;
+  color: #000000 !important;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 500;
+  justify-content: start;
+}
+
+.foton2 {
+  background: #767676;
+  color: #414141 !important;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 500;
+  justify-content: start;
+}
+
+.class3 {
+  margin-left: auto;
+  background: #0066ff;
+  color: #fff !important;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+.class1 {
+  display: flex;
+  gap: 30px;
+}
+.class2 {
+  display: flex;
+  margin-left: 999px; */
+/* }
+
+.htl1 {
+  display: flex;
+  gap: 100px;
+} */
+
+body {
+  background-color: black;
+  margin: 100px;
+  height: 300px;
+  border: 2px solid #0066ff;
+  margin-left: 150px;
+}
+
+h3 {
+  color: rgb(50, 50, 164);
+  text-align: center;
+}
+h1 {
+  color: aliceblue;
+  text-align: center;
+}
+p {
+  color: rgb(245, 249, 250);
+  text-align: center;
+}

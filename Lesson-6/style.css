@@ -1,0 +1,57 @@
+h1 {
+  color: blueviolet;
+  font-size: 20px;
+  font-weight: 200;
+}
+
+p {
+  color: brown;
+  font-size: 10px;
+  width: 50%;
+}
+
+h2 {
+  color: red;
+}
+
+p {
+  color: orange;
+}
+
+span {
+  color: blue;
+}
+
+h3 {
+  color: aqua;
+}
+
+h4 {
+  color: brown;
+}
+
+.lorem {
+  color: chartreuse;
+}
+
+.bekzat {
+  color: blue;
+}
+
+.axmatbek {
+  color: crimson;
+}
+
+.ali {
+  color: darkgreen;
+}
+
+div {
+  width: 50%;
+  margin: auto;
+  background-color: aqua;
+}
+
+.dd {
+  background: red;
+}
